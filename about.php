@@ -21,7 +21,6 @@
     <div class="edu" data-reveal>
       <h3>Bachelor of Science in Information Technology</h3>
       <p class="where">Ramon Magsaysay Memorial Colleges, school year 2026</p>
-      <p class="honors"><strong>Academic honors:</strong> Dean's Lister (2023-2024, 2025-2026)</p>
     </div>
   </section>
   <section class="split">

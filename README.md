@@ -138,3 +138,7 @@ Personal portfolio - All rights reserved.
 
 **Built with ❤️ by Jeorge Andrei**
 
+
+## Home page (one-screen dashboard)
+
+`index.php` is standalone: it does not include header.php or footer.php. Its styles are in `home.css` and its scripts in `home.js`. Run `php build.php` after editing it.
