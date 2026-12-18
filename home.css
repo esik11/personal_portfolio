@@ -155,7 +155,6 @@ dialog .socials{justify-content:flex-start}
 @media (min-width:1001px) and (max-height:760px){.school{gap:.4rem;font-size:.88rem}.school strong{font-size:.9rem}.school .seal{width:44px;height:44px}.seal .i{width:20px;height:20px}}
 @media (min-width:1001px) and (max-height:680px){.school .seal{display:none}}
 @media (min-width:1001px) and (max-width:1150px){.school .seal{display:none}}
-<<<<<<< HEAD
 
 /* Refined motion (off for reduced-motion users) */
 @media (prefers-reduced-motion:no-preference){
