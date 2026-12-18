@@ -7,7 +7,7 @@
         <div class="email-row">
           <!-- TODO: replace both copies of the email below with your real address -->
           <span class="email-chip"><a href="mailto:jeorgeandrei1@gmail.com" style="text-decoration:none">jeorgeandrei1@gmail.com</a>
-            <button type="button" data-copy="your.email@example.com" aria-label="Copy email address"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></span>
+            <button type="button" data-copy="jeorgeandrei1@gmail.com" aria-label="Copy email address"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></span>
         </div>
       </div>
       <div class="footer-links">

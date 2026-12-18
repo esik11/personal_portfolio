@@ -1,108 +1,86 @@
-<?php include 'header.php'; ?>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeorge Andrei | Web developer for remote work</title>
+<meta name="description" content="Jeorge Andrei, BSIT graduate and web developer building full-stack systems and responsive websites. Available for remote work.">
+<link rel="icon" type="image/webp" href="images/kise-pageicon.webp">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="home.css">
+<script>
+(function(){var t=null;try{t=localStorage.getItem('theme')}catch(e){}
+if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+document.documentElement.dataset.theme=t;})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></symbol><symbol id="i-folder" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h6l2 2h10v11H3z"/></symbol><symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol><symbol id="i-case" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v12H3zM8 8V4h8v4M3 13h18"/></symbol><symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></symbol><symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5zM6 11v5c4 3 8 3 12 0v-5"/></symbol><symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></symbol><symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></symbol><symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6zM14 3v5h4"/></symbol><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></symbol><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol><symbol id="i-github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.800-.3 5.5-1.4 5.500-6a4.600 4.600 0 0 0-1.3-3.200 4.300 4.300 0 0 0-.1-3.200s-1.100-.3-3.500 1.3a12 12 0 0 0-6.200 0C6.500 2.800 5.400 3.100 5.400 3.100a4.300 4.300 0 0 0-.1 3.200A4.600 4.600 0 0 0 4 9.500c0 4.600 2.700 5.700 5.500 6-.6.600-.6 1.200-.5 2V21"/></symbol><symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9v11M5 4.500v.1M11 20V9M11 13c0-5 8-5.500 8 0v7"/></symbol><symbol id="i-facebook" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h-2a4 4 0 0 0-4 4v3H6v4h3v7h4v-7h3l1-4h-4V7.500c0-.8.5-1 1-1h2z"/></symbol></defs></svg>
+<div class="app">
+<aside class="side">
+  <div class="who">
+    <img src="images/profile.png" alt="Jeorge Andrei">
+    <p class="name">Jeorge Andrei</p>
+    <p class="role">Web developer</p>
+    <p class="status"><i></i>Open to remote work</p>
+  </div>
+  <div class="socials"><a href="https://github.com/esik11" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></a><a href="https://www.facebook.com/jeorge666" target="_blank" rel="noopener" aria-label="Facebook"><svg class="i" aria-hidden="true"><use href="#i-facebook"/></svg></a><button type="button" id="theme" aria-label="Switch theme"><svg class="i sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="i moon" aria-hidden="true"><use href="#i-moon"/></svg></button></div>
+  <nav aria-label="Main"><a href="index.php" aria-current=page><svg class="i" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></a><a href="projects.php" data-open=projects><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg><span>Projects</span></a><a href="projects.php" data-open=builds><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg><span>Side builds</span></a><a href="about.php" data-open=services><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg><span>Services</span></a><a href="internship.php" data-open=experience><svg class="i" aria-hidden="true"><use href="#i-case"/></svg><span>Experience</span></a><a href="about.php" data-open=about><svg class="i" aria-hidden="true"><use href="#i-user"/></svg><span>About</span></a><a href="mailto:jeorgeandrei1@gmail.com" data-open=contact><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span>Contact</span></a></nav>
+  <div class="side-foot">
+    <a class="resume" href="ELEVENCIONADO_JEORGE_ANDREI_RESUME.pdf" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg>Resume</a>
+    <p>Manila time <b data-clock>--:--</b></p>
+  </div>
+</aside>
+
 <main id="main">
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <p class="status rise"><span class="pulse" aria-hidden="true"></span>Available for remote work opportunities</p>
-      <h1 class="rise">Building websites. <span class="soft">Solving problems remotely.</span></h1>
-      <p class="lede rise">I'm Jeorge Andrei, a BSIT graduate focused on web development and design. I build full-stack systems, create responsive websites, and deliver solutions that work. As a side hobby, I explore video editing and content creation—skills that complement my technical work and show my ability to learn quickly.</p>
-      <div class="hero-actions rise">
-        <a class="btn btn-primary" href="projects.php">See my work <svg class="i i-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-ghost" href="about.php">About me</a>
-      </div>
-    </div>
-    <div class="board"><img src="images/profile.png" alt="Jeorge Andrei - Professional Profile" loading="eager"></div>
-  </div>
-</section>
+  <header class="intro">
+    <div><h1>Building websites. Solving problems remotely.</h1>
+    <p>I’m a BSIT graduate who builds full-stack systems and responsive websites for remote clients.</p></div>
+    <a class="cta" href="mailto:jeorgeandrei1@gmail.com" data-open="contact">Get in touch <svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>
+  </header>
 
-<section class="strip" aria-label="Highlights">
-  <div class="wrap"><ul>
-    <li><span class="num" data-count="3">3</span><span class="label">web development projects delivered</span></li>
-    <li><span class="num" data-count="100">100<small>%</small></span><span class="label">client satisfaction rate</span></li>
-    <li><span class="num" data-count="2">2</span><span class="label">years on the Dean's list</span></li>
-    <li><span class="num" data-count="365">365K<small>+</small></span><span class="label">YouTube views (side hobby)</span></li>
-  </ul></div>
-</section>
+  <section class="tools" aria-label="Tools I work with">
+    <h2>Tools I work with</h2>
+    <div class="belt"><div class="track"><ul><li>Laravel</li><li>PHP</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Wix</li><li>Database design</li><li>CapCut</li><li class="learning">Slack<em>learning</em></li><li class="learning">Trello<em>learning</em></li><li class="learning">Google Workspace<em>learning</em></li><li class="learning">Zoom<em>learning</em></li></ul><ul aria-hidden="true"><li>Laravel</li><li>PHP</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Wix</li><li>Database design</li><li>CapCut</li><li class="learning">Slack<em>learning</em></li><li class="learning">Trello<em>learning</em></li><li class="learning">Google Workspace<em>learning</em></li><li class="learning">Zoom<em>learning</em></li></ul></div></div>
+  </section>
 
-<div class="marquee" aria-label="Skills"><div class="marquee-track"><ul><li>Web Development</li><li>Responsive Design</li><li>Laravel</li><li>PHP</li><li>JavaScript</li><li>Wix Development</li><li>Database design</li><li>HTML and CSS</li><li>Video Editing (Hobby)</li><li>Content Creation</li><li>Client Communication</li><li>Remote Collaboration</li></ul><div aria-hidden="true" style="display:contents"><ul><li>Web Development</li><li>Responsive Design</li><li>Laravel</li><li>PHP</li><li>JavaScript</li><li>Wix Development</li><li>Database design</li><li>HTML and CSS</li><li>Video Editing (Hobby)</li><li>Content Creation</li><li>Client Communication</li><li>Remote Collaboration</li></ul></div></div></div>
-
-<section class="section" style="padding-top:clamp(3.5rem,8vw,6.5rem)">
-  <div class="wrap">
-    <div class="section-head"><div><h2>Featured work</h2><p>Web development projects and side work showcasing my technical and creative skills.</p></div>
-      <a class="link-arrow" href="projects.php#featured">See all <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-    <div class="side-grid"><a class="side-card" href="#" data-category="design" data-reveal style="--d:0.00s">
-  <div class="thumb"><span class="platform">Web Development</span><span class="glyph"><svg class="i" aria-hidden="true"><use href="#i-shapes"/></svg></span></div>
-  <div class="side-body"><h3>DOi PC Commercial Website</h3><p>Full-featured e-commerce landing page with product catalog, custom PC builder tool, and service showcase. Built with PHP, CSS, and JavaScript.</p>
-    <div class="side-meta"><span>In Development</span><span class="go">View details <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></div></div>
-</a><a class="side-card" href="#" data-category="design" data-reveal style="--d:0.06s">
-  <div class="thumb"><span class="platform">Wix</span><span class="glyph"><svg class="i" aria-hidden="true"><use href="#i-shapes"/></svg></span></div>
-  <div class="side-body"><h3>Music Licensing Platform</h3><p>Custom Wix website for entertainment music industry client. Features artist song rental system with payment integration and content management.</p>
-    <div class="side-meta"><span>Freelance Project</span><span class="go">Completed <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></div></div>
-</a><a class="side-card" href="https://www.youtube.com/channel/UCuJYEWTWyWxIFnkayckLn5w" target="_blank" rel="noopener" data-category="video" data-reveal style="--d:0.12s">
-  <div class="thumb"><img src="images/side/storytelling_profile.jpg" alt="Storytelling YouTube Channel"><span class="platform">YouTube</span><span class="glyph"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg></span></div>
-  <div class="side-body"><h3>Video Editing (Side Hobby)</h3><p>Storytelling channel exploring video editing with CapCut. A creative outlet that demonstrates my ability to learn new tools quickly—gained 229K+ views as a learning project.</p>
-    <div class="side-meta"><span>Hobby project</span><span class="go">Watch channel <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></div></div>
-</a><a class="side-card" href="https://www.youtube.com/channel/UChgBdkvngZsTE6MItCQzadg" target="_blank" rel="noopener" data-category="video" data-reveal style="--d:0.18s">
-  <div class="thumb"><img src="images/side/ranking_profile.jpg" alt="Ranking YouTube Channel"><span class="platform">YouTube</span><span class="glyph"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg></span></div>
-  <div class="side-body"><h3>Content Creation (Side Project)</h3><p>Ranking channel where I experimented with content strategy and editing techniques. Shows my curiosity and willingness to explore beyond my core IT skills.</p>
-    <div class="side-meta"><span>Side project</span><span class="go">Watch channel <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></div></div>
-</a></div>
+  <div class="grid">
+    <section class="tile t-projects">
+      <a class="tile-head" href="projects.php" data-open="projects"><span class="badge"><svg class="i" aria-hidden="true"><use href="#i-folder"/></svg></span><span><b>Projects</b><small>Two full-stack Laravel systems</small></span><span class="more"><svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+      <div class="slides"><figure class="on"><img src="images/salamatdoc-screenshots/dashboard-salamatdoc.png" alt="SalamatDoc Clinic System screenshot"><figcaption>SalamatDoc Clinic System</figcaption></figure><figure class=""><img src="images/ccj-screenshots/ccjdashboard.png" alt="CCJ Records System screenshot"><figcaption>CCJ Records System</figcaption></figure><figure class=""><img src="images/salamatdoc-screenshots/appointmentscheduling-salamatdoc.png" alt="SalamatDoc appointments screenshot"><figcaption>SalamatDoc appointments</figcaption></figure></div>
+    </section>
+    <section class="tile t-about">
+      <a class="tile-head" href="about.php" data-open="about"><span class="badge"><svg class="i" aria-hidden="true"><use href="#i-user"/></svg></span><span><b>About</b><small>BSIT graduate, curious and adaptable</small></span><span class="more"><svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+      <a class="deck" href="about.php" data-open="about" aria-label="About me"><img src="images/internship/internship2.jpg" alt=""><img src="images/internship/internship3.jpg" alt=""><img src="images/profile.png" alt=""></a>
+    </section>
+    <section class="tile t-edu">
+      <a class="tile-head" href="about.php" data-open="education"><span class="badge"><svg class="i" aria-hidden="true"><use href="#i-cap"/></svg></span><span><b>Education</b><small>BS Information Technology</small></span><span class="more"><svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+      <div class="school"><p class="seal"><svg class="i" aria-hidden="true"><use href="#i-cap"/></svg></p><p><strong>Ramon Magsaysay Memorial Colleges</strong><br><span>School year 2026</span></p></div>
+    </section>
+    <section class="tile t-builds">
+      <a class="tile-head" href="projects.php" data-open="builds"><span class="badge"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg></span><span><b>Side builds</b><small>Click a channel to watch it on YouTube</small></span><span class="more"><svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+      <div class="builds"><a class="channel" href="https://www.youtube.com/channel/UCuJYEWTWyWxIFnkayckLn5w" target="_blank" rel="noopener"><img src="images/side/storytelling_profile.jpg" alt=""><b>Storytelling channel</b><small>229K+ views</small><span class="watch"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>Watch</span></a><a class="channel" href="https://www.youtube.com/channel/UChgBdkvngZsTE6MItCQzadg" target="_blank" rel="noopener"><img src="images/side/ranking_profile.jpg" alt=""><b>Ranking channel</b><small>Side project</small><span class="watch"><svg class="i" aria-hidden="true"><use href="#i-play"/></svg>Watch</span></a><a class="client" href="projects.php" data-open="builds"><b>DOi PC Commercial Website</b><small>Completed</small></a><a class="client" href="projects.php" data-open="builds"><b>Music Licensing Platform</b><small>Completed</small></a></div>
+    </section>
+    <section class="tile t-services">
+      <a class="tile-head" href="about.php" data-open="services"><span class="badge"><svg class="i" aria-hidden="true"><use href="#i-layers"/></svg></span><span><b>Services</b><small>What I can do for you</small></span><span class="more"><svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+      <ul class="list"><li><a href="about.php" data-open="services"><span>Full-stack web apps</span></a></li><li><a href="about.php" data-open="services"><span>Responsive websites</span></a></li><li><a href="about.php" data-open="services"><span>Wix websites</span></a></li><li><a href="about.php" data-open="services"><span>Database design</span></a></li><li><a href="about.php" data-open="services"><span>Technical support</span></a></li></ul>
+    </section>
+    <section class="tile t-exp">
+      <a class="tile-head" href="internship.php" data-open="experience"><span class="badge"><svg class="i" aria-hidden="true"><use href="#i-case"/></svg></span><span><b>Experience</b><small>Computer Technician at DOi PC, Feb to Apr 2026</small></span><span class="more"><svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+      <ul class="stats"><li><b data-count="20" data-suffix="+">20+</b><span>client requests handled</span></li><li><b data-count="100" data-suffix="%">100%</b><span>delivery rate, quality maintained</span></li></ul>
+    </section>
   </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div class="section-head"><div><h2>Web development projects</h2><p>Full-stack systems built from requirements gathering to deployment.</p></div>
-      <a class="link-arrow" href="projects.php#academic">All projects <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
-    <article class="work" data-reveal>
-  <a class="screen-link" href="project-salamatdoc.html" aria-label="Open case study: SalamatDoc Clinic System" tabindex="-1"><div class="screen"><div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="images/salamatdoc-screenshots/dashboard-salamatdoc.png" alt="SalamatDoc Clinic System dashboard screenshot" loading="lazy" ></div></a>
-  <div>
-    <img class="work-logo" src="images/salamatdoc.jpg" alt="" width="52" height="52" loading="lazy">
-    <p class="kind">Thesis project</p>
-    <h3><a href="project-salamatdoc.html">Online Integrated Information System for SalamatDoc Clinic</a></h3>
-    <p>A clinic management system for patient records, appointments and consultations. As thesis project lead I handled everything from requirements gathering to deployment.</p>
-    <div class="tags"><span class="tag">Laravel Framework</span><span class="tag">PHP</span><span class="tag">JavaScript, CSS</span></div>
-    <div class="work-actions">
-      <a class="btn btn-primary btn-sm" href="project-salamatdoc.html">Read case study <svg class="i i-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      <a class="link-arrow" href="project-salamatdoc-docs.html">View documentation</a>
-    </div>
-  </div>
-</article>
-    <article class="work" data-reveal>
-  <a class="screen-link" href="project-ccj.html" aria-label="Open case study: CCJ Records System" tabindex="-1"><div class="screen"><div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="images/ccj-screenshots/ccjdashboard.png" alt="CCJ Records System dashboard screenshot" loading="lazy" ></div></a>
-  <div>
-    <img class="work-logo" src="images/ccj.png" alt="" width="52" height="52" loading="lazy">
-    <p class="kind">Academic project</p>
-    <h3><a href="project-ccj.html">Derogatory Records Management System for CCJ Department</a></h3>
-    <p>A web-based records system that replaces paper tracking of complaints and derogatory records. I built the derogatory module: database design, backend logic and the user interface.</p>
-    <div class="tags"><span class="tag">Laravel Framework</span><span class="tag">PHP</span><span class="tag">JavaScript, CSS</span></div>
-    <div class="work-actions">
-      <a class="btn btn-primary btn-sm" href="project-ccj.html">Read case study <svg class="i i-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-      <a class="link-arrow" href="project-ccj-docs.html">View documentation</a>
-    </div>
-  </div>
-</article>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap">
-    <div style="max-width:48rem;margin:0 auto;text-align:center" data-reveal>
-      <h2>Remote work ready</h2>
-      <p style="font-size:1.125rem;line-height:1.6;margin-top:1rem">Self-motivated and deadline-driven with strong communication skills. Adaptable to new tools and workflows with a curiosity for continuous learning. Currently expanding expertise in Slack, Trello, Google Workspace, and Zoom to enhance remote collaboration capabilities.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap teaser">
-    <div data-reveal>
-      <h2>Professional experience at DOi PC</h2>
-      <p>From February to April 2026, I worked at DOi PC Computer Parts &amp; Accessories, where I honed my client communication skills, managed multiple service requests simultaneously, and delivered solutions under deadline pressure. This experience strengthened my problem-solving abilities and taught me to work independently while maintaining quality standards.</p>
-      <a class="btn btn-ghost" href="internship.php">See the experience <svg class="i i-go" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-    </div>
-    <div class="duo" data-reveal style="--d:.1s"><img src="images/internship/internship2.jpg" alt="Working at DOi PC" loading="lazy"><img src="images/internship/internship3.jpg" alt="Client service at DOi PC" loading="lazy"></div>
-  </div>
-</section>
 </main>
-<?php include 'footer.php'; ?>
+</div>
+<dialog id="p-projects" aria-labelledby="h-projects"><div class="panel"><header><h2 id="h-projects">Web development projects</h2><button type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></header><div class="panel-body"><article class="case"><img src="images/salamatdoc-screenshots/dashboard-salamatdoc.png" alt="SalamatDoc Clinic System dashboard"><div><p class="kind">Thesis project, team lead</p><h3>SalamatDoc Clinic System</h3><p>A clinic management system for patient records, appointments and consultations. I handled everything from requirements gathering to deployment.</p><p class="stack">Laravel, PHP, JavaScript, CSS</p>
+<p class="actions"><a class="cta" href="project-salamatdoc.html">Read case study</a><a href="project-salamatdoc-docs.html">View documentation</a></p></div></article><article class="case"><img src="images/ccj-screenshots/ccjdashboard.png" alt="CCJ Derogatory Records System dashboard"><div><p class="kind">Academic project</p><h3>CCJ Derogatory Records System</h3><p>Replaces paper tracking of complaints and derogatory records. I built the derogatory module: database design, backend logic and interface.</p><p class="stack">Laravel, PHP, JavaScript, CSS</p>
+<p class="actions"><a class="cta" href="project-ccj.html">Read case study</a><a href="project-ccj-docs.html">View documentation</a></p></div></article><p class="panel-foot"><a href="projects.php">See all projects</a></p></div></div></dialog><dialog id="p-services" aria-labelledby="h-services"><div class="panel"><header><h2 id="h-services">How I can help</h2><button type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></header><div class="panel-body"><div class="row"><h3>Full-stack web apps</h3><p>Laravel and PHP, from requirements to deployment</p></div><div class="row"><h3>Responsive websites</h3><p>Pages that work on phone, tablet and desktop</p></div><div class="row"><h3>Wix websites</h3><p>Custom Wix builds with payments and content management</p></div><div class="row"><h3>Database design</h3><p>Structured records behind your system</p></div><div class="row"><h3>Technical support</h3><p>Clear help for non-technical users</p></div><p class="actions"><a class="cta" href="mailto:jeorgeandrei1@gmail.com?subject=Project%20inquiry">Email me about your project</a></p></div></div></dialog><dialog id="p-builds" aria-labelledby="h-builds"><div class="panel"><header><h2 id="h-builds">Side builds</h2><button type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></header><div class="panel-body"><a class="row linked" href="https://www.youtube.com/channel/UCuJYEWTWyWxIFnkayckLn5w" target="_blank" rel="noopener"><img src="images/side/storytelling_profile.jpg" alt=""><span><h3>Storytelling channel</h3><p>A side hobby exploring video editing and picking up new tools quickly.</p><p class="stack">YouTube, CapCut, 229K+ views</p></span><svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="row linked" href="https://www.youtube.com/channel/UChgBdkvngZsTE6MItCQzadg" target="_blank" rel="noopener"><img src="images/side/ranking_profile.jpg" alt=""><span><h3>Ranking channel</h3><p>Experiments with content strategy and editing techniques.</p><p class="stack">YouTube, Side project</p></span><svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a><div class="row"><h3>DOi PC Commercial Website</h3><p>A commercial website for a local computer shop in General Santos City, built to improve its online presence and boost sales. Includes a PC set catalog, quote requests and a PHP admin panel.</p><p class="stack">PHP, HTML, CSS, JavaScript, Completed <a href="project-doipc.html">Read case study</a> <a href="https://doi-pc.gamer.free/" target="_blank" rel="noopener">Visit live site</a></p></div><div class="row"><h3>Music Licensing Platform</h3><p>Custom Wix website for a music industry client, with an artist song rental system, payment integration and content management.</p><p class="stack">Wix, freelance, Completed</p></div></div></div></dialog><dialog id="p-experience" aria-labelledby="h-experience"><div class="panel"><header><h2 id="h-experience">Computer Technician at DOi PC</h2><button type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></header><div class="panel-body"><p class="kind">DOi PC Computer Parts &amp; Accessories, February to April 2026 (internship)</p>
+<ul class="checks"><li>Communicated with clients to understand their needs and provide solutions</li><li>Managed multiple service requests while maintaining quality standards</li><li>Delivered solutions under deadline pressure with minimal supervision</li><li>Explained technical fixes clearly to non-technical customers</li><li>Collaborated with the team to keep daily operations smooth</li></ul><p class="panel-foot"><a href="internship.php">Open the full experience page</a></p></div></div></dialog><dialog id="p-about" aria-labelledby="h-about"><div class="panel"><header><h2 id="h-about">About me</h2><button type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></header><div class="panel-body"><p>I’m a recent BSIT graduate with a strong foundation in web development and design. My academic work gave me hands-on experience building full-stack systems, from database design to user interfaces.</p>
+<p>Video editing and content creation are my side hobbies. They show how quickly I pick up new tools.</p>
+<p>I’m curious, adaptable and self-motivated, comfortable working independently while staying responsive to team needs and client feedback.</p><p class="panel-foot"><a href="about.php">Read more about me</a></p></div></div></dialog><dialog id="p-education" aria-labelledby="h-education"><div class="panel"><header><h2 id="h-education">Education</h2><button type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></header><div class="panel-body"><h3>Bachelor of Science in Information Technology</h3><p>Ramon Magsaysay Memorial Colleges, school year 2026</p></div></div></dialog><dialog id="p-contact" aria-labelledby="h-contact"><div class="panel"><header><h2 id="h-contact">Let’s build something together</h2><button type="button" data-close aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></header><div class="panel-body"><p>Available for remote web development and design work.</p><p class="email"><a href="mailto:jeorgeandrei1@gmail.com">jeorgeandrei1@gmail.com</a><button type="button" data-copy="jeorgeandrei1@gmail.com">Copy</button></p>
+<p class="actions"><a class="cta" href="mailto:jeorgeandrei1@gmail.com?subject=Project%20inquiry">Send an email</a><a href="ELEVENCIONADO_JEORGE_ANDREI_RESUME.pdf" target="_blank" rel="noopener">Resume (PDF)</a></p><div class="socials"><a href="https://github.com/esik11" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg></a><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></a><a href="https://www.facebook.com/jeorge666" target="_blank" rel="noopener" aria-label="Facebook"><svg class="i" aria-hidden="true"><use href="#i-facebook"/></svg></a></div></div></div></dialog>
+<script src="home.js"></script>
+</body>
+</html>

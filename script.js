@@ -16,6 +16,7 @@
       root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
       try { localStorage.setItem('theme', root.dataset.theme); } catch (e) { /* storage unavailable */ }
       sync();
+      root.classList.add('theme-anim'); setTimeout(() => root.classList.remove('theme-anim'), 600);
     });
   }
 
@@ -82,6 +83,8 @@
   }
 
   /* ---------- Scroll reveal ---------- */
+  /* Case-study blocks get the same reveal as the cards */
+  $$('.case-row, .facts, .pager').forEach((el, i) => { if (!el.hasAttribute('data-reveal')) el.setAttribute('data-reveal', ''); });
   const reveals = $$('[data-reveal]');
   if (reveals.length && 'IntersectionObserver' in window) {
     const io = new IntersectionObserver((entries) => {
