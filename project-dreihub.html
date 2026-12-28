@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DREI HUB PC Builder App | Jeorge Andrei</title>
+<meta name="description" content="DREI HUB is a mobile app for building a gaming PC: pick the parts, watch them fit together in 3D and see right away if something doesn't match.">
+<meta name="theme-color" content="#071f18">
+<link rel="icon" type="image/webp" href="images/kise-pageicon.webp">
+<link rel="preload" href="fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>
+  /* Set the theme before first paint so there is no flash */
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (!t) t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    document.documentElement.dataset.theme = t;
+    document.documentElement.classList.add('js');
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></symbol>
+<symbol id="i-shapes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="1"/><circle cx="17" cy="7" r="4"/><path d="M12 21l4.5-8 4.5 8z"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a1 1 0 0 1 1-1h9"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+</defs></svg>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Jeorge Andrei, home"><span class="brand-mark">JA</span><span>Jeorge Andrei</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a><a href="about.html">About me</a><a href="internship.html">Internship</a><a href="projects.html" aria-current="page">Projects</a>
+      <a class="btn btn-ghost btn-sm" href="ELEVENCIONADO_JEORGE_ANDREI_RESUME.pdf" target="_blank" rel="noopener">Resume <svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme"><svg class="i i-sun" aria-hidden="true"><use href="#i-sun"/></svg><svg class="i i-moon" aria-hidden="true"><use href="#i-moon"/></svg></button>
+      <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+<nav class="subnav" aria-label="Project pages"><div class="wrap"><a href="project-dreihub.html" aria-current="page">Overview</a></div></nav><div class="wrap">
+  <header class="case-head">
+    <a class="crumb" href="projects.html"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg> All projects</a>
+    <h1>DREI HUB PC Builder App</h1>
+    <div class="tags"><span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">TypeScript</span><span class="tag">Three.js</span><span class="tag">Supabase</span></div>
+  </header>
+  <div class="case-cover"><div class="screen"><div class="screen-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="drei-hub/media/cover.webp" alt="Three DREI HUB screens: the parts catalog, the home screen and the 3D PC builder" loading="eager"></div></div>
+  <dl class="facts">
+    <div><dt>My role</dt><dd>Designer and developer</dd></div>
+    <div><dt>Project type</dt><dd>Personal project</dd></div>
+    <div><dt>Built with</dt><dd>React Native (Expo), TypeScript, Three.js, Supabase</dd></div>
+  </dl>
+  <section class="case-row"><h2>Overview</h2><div><p>A mobile app for building a gaming PC. Pick your parts, watch them fit together in 3D, and see right away if something doesn't match.</p><div class="case-links"><a class="btn btn-primary" href="drei-hub/" target="_blank" rel="noopener">Open live demo <svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a></div></div></section>
+  <section class="case-row"><h2>Goal</h2><div><p>Choosing PC parts is hard when you can't see how they fit together or tell if they work with each other. I wanted an app that helps both enthusiasts and first-time builders.</p></div></section>
+  <section class="case-row"><h2>My role</h2><div><p><strong>Designer and developer</strong></p><p>I planned, designed, directed and built the app, from the screens and branding to the 3D builder and the database.</p></div></section>
+  <section class="case-row"><h2>Demo video</h2><div><video src="drei-hub/media/demo.mp4" poster="drei-hub/media/home.webp" controls muted playsinline preload="none" width="624" height="1350" aria-label="Demo of DREI HUB: adding eight parts to a PC, turning it in 3D and opening the quote summary" style="display:block;width:100%;max-width:320px;height:auto;border:1px solid var(--line-strong);border-radius:14px;background:#0e0e10"></video></div></section>
+  <section class="case-row"><h2>What I built</h2><div><ul class="check-list"><li>A 3D PC builder you can turn, where each part goes into its real place, such as the graphics card in the motherboard's slot</li><li>Compatibility checks for socket, memory type, size and power, explained in plain words</li><li>Ready-made builds and a running total</li><li>A parts catalog with prices and stock</li><li>A quote request with a full summary</li><li>A saved build that stays on the device</li></ul></div></section>
+  <section class="case-row"><h2>Behind the app</h2><div><p>The full version reads products, stock and quotes from Supabase, with a separate admin panel I built in React. This live demo uses sample data and sends nothing.</p></div></section>
+  <section class="case-row"><h2>Tools and languages</h2><div><ul class="check-list"><li><strong>React Native, Expo and Expo Router</strong> for the app and its screens</li><li><strong>TypeScript</strong> for the app code</li><li><strong>Three.js</strong> for the 3D PC</li><li><strong>Supabase</strong> for products, stock and quotes in the full version</li><li><strong>Zustand</strong> for the build in progress</li><li><strong>Git</strong> for version control</li></ul></div></section>
+  <section class="case-row"><h2>Outcome</h2><div><p>A working app for Android, tested on an emulator, with a web demo anyone can try. The iPhone version has not been tested on a real device.</p></div></section>
+  <section class="case-row"><h2>Reflection</h2><div><p><strong>Key learnings:</strong></p><ul class="check-list"><li>Making 3D run smoothly by drawing only when something changes</li><li>Keeping the compatibility rules in one clear place</li><li>Testing one small step at a time</li><li>Using AI tools as a coding assistant while I made the decisions and tested each step</li></ul></div></section>
+  <section class="case-row" style="display:block"><h2 style="position:static;margin-bottom:1.4rem">Screens</h2><div class="shots" data-lightbox><figure class="shot"><img src="drei-hub/media/home.webp" alt="DREI HUB home screen with a 3D PC and the Start your build button" width="780" height="1688" loading="lazy"><figcaption><p>Home</p></figcaption></figure><figure class="shot"><img src="drei-hub/media/builder.webp" alt="PC builder with a finished 3D PC, the part tabs and a total of 45,900 pesos" width="780" height="1688" loading="lazy"><figcaption><p>A complete build in the 3D builder</p></figcaption></figure><figure class="shot"><img src="drei-hub/media/back.webp" alt="PC builder with the 3D PC turned to show the ports and fan on its back" width="780" height="1688" loading="lazy"><figcaption><p>The PC turned to show its back</p></figcaption></figure><figure class="shot"><img src="drei-hub/media/warning.webp" alt="PC builder warning that the processor and the motherboard have different sockets" width="780" height="1688" loading="lazy"><figcaption><p>A warning when parts don't match</p></figcaption></figure><figure class="shot"><img src="drei-hub/media/parts.webp" alt="Parts screen with eight kinds of PC parts and the number of products in each" width="780" height="1688" loading="lazy"><figcaption><p>Parts catalog</p></figcaption></figure><figure class="shot"><img src="drei-hub/media/product.webp" alt="Product page of a graphics card with its specifications, price and stock" width="780" height="1688" loading="lazy"><figcaption><p>Product page</p></figcaption></figure><figure class="shot"><img src="drei-hub/media/quote.webp" alt="Quote summary listing eight parts with their prices and the total" width="780" height="1688" loading="lazy"><figcaption><p>Quote summary</p></figcaption></figure></div></section>
+  <section class="case-row"><h2>Project links</h2><div><div class="case-links"><a class="btn btn-primary" href="drei-hub/" target="_blank" rel="noopener">Open live demo <svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a><a class="btn btn-ghost" href="projects.html">Back to all projects</a></div><p class="muted-p" style="margin-top:1.2rem">Personal project with sample products and prices. Not affiliated with the brands shown.</p></div></section>
+  <nav class="pager" aria-label="More projects"><a class="prev" href="projects.html"><small>Back to</small><span>All projects</span></a><a class="next" href="project-doipc.html"><small>Next project</small><span>DOi PC Commercial Website</span></a></nav>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-main">
+      <div>
+        <h2>Let's build something together</h2>
+        <p>Available for remote web development and design opportunities. I build functional, responsive websites and full-stack systems. Whether you need a custom web application, a Wix site, or technical support for your team, I'm ready to contribute.</p>
+        <div class="email-row">
+          <!-- TODO: replace both copies of the email below with your real address -->
+          <span class="email-chip"><a href="mailto:jeorgeandrei1@gmail.com" style="text-decoration:none">jeorgeandrei1@gmail.com</a>
+            <button type="button" data-copy="jeorgeandrei1@gmail.com" aria-label="Copy email address"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <!-- TODO: replace each # with your real profile link -->
+        <a href="https://github.com/esik11" target="_blank" rel="noopener">GitHub <svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn <svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>
+        <a href="https://www.facebook.com/jeorge666" target="_blank" rel="noopener">Facebook <svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>
+        <a href="ELEVENCIONADO_JEORGE_ANDREI_RESUME.pdf" target="_blank" rel="noopener">Resume (PDF) <svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>&copy; 2026 Jeorge Andrei Elevencionado</span>
+      <span class="clock"><span class="pulse" aria-hidden="true"></span>Local time in Manila <b data-clock>--:--</b></span>
+      <button class="to-top" type="button" data-to-top>Back to top <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+</footer>
+<button class="icon-btn fab" type="button" data-to-top aria-label="Back to top"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+<script src="script.js"></script>
+</body>
+</html>
+

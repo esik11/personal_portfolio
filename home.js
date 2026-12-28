@@ -8,8 +8,6 @@
     root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
     try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
     root.classList.add('theme-anim'); setTimeout(() => root.classList.remove('theme-anim'), 600);
-=======
->>>>>>> 3be0e8daca440e8fb40ea86f454b6a36ddb955d9
   });
 
   /* Detail panels. Without JS the same links open the full pages. */
