@@ -18,6 +18,10 @@
       <button class="filter" type="button" data-filter="design" aria-pressed="false">Web Design</button>
     </div>
     <div class="side-grid"><article class="side-card featured" data-category="design" data-reveal style="--d:0.00s;grid-column:1/-1">
+  <div class="thumb"><img src="images/sidequest-screenshots/cover.webp" alt="SideQuest Supply home page with clothes hanging on a rail and a size tag" loading="lazy" style="object-position:center"><span class="platform">Web Development</span></div>
+  <div class="side-body"><h3>SideQuest Supply Thrift Store</h3><p>A website for a friend's thrift shop, where every piece is one of a kind. Browse clothes on a hanging rail, then claim one through Instagram. The owner runs it from a private dashboard. Built with Next.js, React, TypeScript and Tailwind CSS.</p>
+    <div class="side-meta" style="flex-wrap:wrap"><span>Live</span><span class="work-actions"><a class="go" href="project-sidequest.html">Read case study <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="go" href="https://sidequest-gsc.netlify.app/" target="_blank" rel="noopener">Visit website <svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a></span></div></div>
+</article><article class="side-card featured" data-category="design" data-reveal style="--d:0.00s;grid-column:1/-1">
   <div class="thumb"><img src="drei-hub/media/cover.webp" alt="DREI HUB parts catalog, home screen and 3D PC builder" loading="lazy"><span class="platform">Mobile App</span></div>
   <div class="side-body"><h3>DREI HUB PC Builder App</h3><p>A mobile app for building a gaming PC. Pick your parts, watch them fit together in 3D, and see right away if something doesn't match. Built with React Native, TypeScript, Three.js and Supabase.</p>
     <div class="side-meta" style="flex-wrap:wrap"><span>Personal project</span><span class="work-actions"><a class="go" href="project-dreihub.html">Read case study <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a><a class="go" href="drei-hub/" target="_blank" rel="noopener">Try live demo <svg class="i" aria-hidden="true"><use href="#i-ext"/></svg></a></span></div></div>
